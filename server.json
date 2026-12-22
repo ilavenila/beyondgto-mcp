@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.beyondgto/poker-charts",
+  "title": "Poker Equity Calculator & Preflop GTO Charts - BeyondGTO",
+  "description": "Hold'em equity calculator (preflop and on a board) plus solver GTO preflop charts and ranges.",
+  "version": "1.1.0",
+  "websiteUrl": "https://beyondgto.com/connector",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://beyondgto.com/mcp" }
+  ]
+}
