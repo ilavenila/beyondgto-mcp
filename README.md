@@ -11,7 +11,7 @@ A connector (remote MCP server) that gives ChatGPT, Claude and other AI assistan
 
 ## Add it
 
-**Claude (web and desktop):** Settings, then Connectors, then Add custom connector. Paste `https://beyondgto.com/mcp`.
+**Claude (web and desktop):** Settings, then Connectors, browse the directory and search for BeyondGTO. Or choose Add custom connector and paste `https://beyondgto.com/mcp`.
 
 **Claude Code:**
 
